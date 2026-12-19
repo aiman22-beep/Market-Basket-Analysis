@@ -67,7 +67,7 @@ if not top_products.empty:
         orientation="h", title="Top 10 products"
     )
     fig.update_layout(yaxis_title="Product", xaxis_title="Number of transactions")
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 else:
     st.info("No products match the selected filters.")
 
@@ -80,8 +80,8 @@ if "transaction_id" in filtered.columns:
         labels={"distinct_products": "Distinct products per transaction"},
         title="Number of distinct products in each basket"
     )
-    st.plotly_chart(hist, use_container_width=True)
+    st.plotly_chart(hist, width="stretch")
 
 st.subheader("Transaction records")
-st.dataframe(filtered.head(1000), use_container_width=True, hide_index=True)
+st.dataframe(filtered.head(1000), width="stretch", hide_index=True)
 st.caption("Showing up to the first 1,000 filtered rows.")
