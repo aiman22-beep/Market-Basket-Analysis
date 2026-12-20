@@ -132,7 +132,7 @@ Market-Basket-Analysis/
     ├── 2_EDA.py
     ├── 3_Apriori.py
     ├── 4_Rules.py
-    └── Recommender.py
+    └── 5_Recommender.py
 ```
 
 ---
