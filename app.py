@@ -6,8 +6,8 @@ st.set_page_config(page_title="Market Basket Analysis", page_icon="🛒", layout
 st.title("🛒 Market Basket Analysis")
 st.subheader("Retail Transaction Insights")
 st.write(
-    "Explore the prepared transaction dataset and understand customer purchasing "
-    "patterns. The Data page provides filters, summary metrics, and visualizations."
+    "Explore retail transactions, discover purchasing patterns, generate association "
+    "rules, and view product recommendations."
 )
 
 root = Path(__file__).resolve().parent
@@ -22,9 +22,12 @@ elif raw_file.exists():
 else:
     st.warning("Dataset not found. Add dataset/file.csv or outputs/cleaned_transactions.csv.")
 
-st.markdown("### Project sections")
+st.markdown("### Project pages")
 st.markdown(
-    "- **Data:** inspect transactions, filter products and locations, and view charts.\n"
-    "- **Mining and association rules:** add the team's Apriori results here when they are ready."
+    "- **Data:** browse transaction records and view dataset summary information.\n"
+    "- **EDA:** explore distributions, trends, and patterns in the transaction data.\n"
+    "- **Apriori:** generate frequent itemsets using the Apriori algorithm.\n"
+    "- **Rules:** inspect association rules and their support, confidence, and lift.\n"
+    "- **Recommender:** explore product recommendations based on association rules."
 )
-st.info("Use the page navigation in the sidebar to open the Data page.")
+st.info("Use the page navigation in the sidebar to open any of the five project pages.")
