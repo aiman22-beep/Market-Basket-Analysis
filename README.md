@@ -153,6 +153,10 @@ python -m streamlit run app.py
 
 Then open **http://localhost:8501** in your browser.
 
+### 🌐 Live App
+
+[Open Market Basket Analysis Live App](https://market-basket-analysis-zzc2dmibzbkpaaf3ycuxtd.streamlit.app/)
+
 ---
 
 ## 🛠️ Tech Stack
